@@ -1,0 +1,12 @@
+#define CANINT 1 
+#define CANMOD 1 
+#define CANRAD 1 
+#define CANUNL 1 
+#define ALBEDO 2 
+#define CONDCT 1 
+#define DENSTY 1 
+#define EXCHNG 1 
+#define HYDROL 1 
+#define SGRAIN 1 
+#define SNFRAC 1 
+#define ZOFFST 1 

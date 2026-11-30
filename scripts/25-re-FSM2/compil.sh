@@ -1,0 +1,9 @@
+# Compile FSM2
+cd src
+gfortran -cpp -O3 -o ../FSM2 -I/usr/include/                          \
+FSM2_MODULES.F90 FSM2_PARAMS.F90 FSM2_GRID.F90 FSM2_TIMESTEP.F90      \
+READNC.F90 CANOPY.F90 INTERCEPT.F90 LUDCMP.F90 PSIMH.F90 QSAT.F90     \
+SNOW.F90 SOIL.F90 SRFEBAL.F90 SWRAD.F90 THERMAL.F90 TRIDIAG.F90       \
+TWOSTREAM.F90 -lnetcdff -lnetcdf 
+rm *.mod
+

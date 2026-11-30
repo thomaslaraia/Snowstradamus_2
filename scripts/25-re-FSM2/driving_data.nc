@@ -1,0 +1,1 @@
+/scratch/s1803229/fsm2_flux/S01/2026_06/driving_data.nc

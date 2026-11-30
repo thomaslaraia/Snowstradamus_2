@@ -11,7 +11,6 @@ if [[ ${1:-} == --finish ]]; then
     "$py" "$project/finish_region.py" "$input" "$dest"
     for ((i=0; i<tasks; i++)); do rm -f "$dest/logs/${array}_${i}.out"; done
     rm -f "$dest/logs/finish-${SLURM_JOB_ID}.out" "$dest/.active_jobs"
-    rm -f "$dest/model.toml"
     rmdir "$dest/logs" 2>/dev/null || true
     exit 0
 fi
@@ -65,7 +64,7 @@ cd "$project"
 "$py" -c 'from model import prepare; from pathlib import Path; import sys; prepare(Path(sys.argv[1]))' "$dest/model.toml"
 if [[ -f "$dest/$4.nc" ]]; then
     "$py" "$project/finish_region.py" "$input" "$dest"
-    rm -f "$dest/model.toml" "$dest/.active_jobs"
+    rm -f "$dest/.active_jobs"
     rmdir "$dest/logs" 2>/dev/null || true
     exit 0
 fi
